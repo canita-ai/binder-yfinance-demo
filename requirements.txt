@@ -1,0 +1,7 @@
+# Core scientific stack
+pandas
+numpy
+matplotlib
+scipy
+# Finance data
+yfinance
